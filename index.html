@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="The personal homepage of Jacki Essig, PhD: neuroscientist, biotech builder, and curious artist." />
+  <title>Jacki Essig, PhD | Leading with curiosity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Jacki Essig home">
+        <span class="brand-mark">J</span>
+        <span>Jacki Essig, PhD</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#outside">Outside the lab</a>
+        <a href="#move">Move</a>
+        <a href="#curio">Curio Pieces</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content reveal">
+        <div class="eyebrow">Life is an experiment</div>
+        <h1>Hello world, I’m Jacki.</h1>
+        <p class="hero-subtitle">
+          I'm genuinely curious about the people and flavors of the world.  I love ideas that explore the relationship between the self, others, and the fabric of reality. I thrive on the exponential slope of the S-shaped learning curve, and I'm currently motivated to expand my knowledge in new scientific domains, business ownership, and the art of stillness. 
+        </p>
+        <p class="hero-note">
+          *Like myself, this site is a work in progress*.
+        </p>
+        <p class="construction-note">
+          Professional site coming soon.
+        </p>
+
+        <div class="button-row">
+          <!-- Replace # with your LinkedIn URL, for example: https://www.linkedin.com/in/your-profile/ -->
+          <a class="button" href="https://www.linkedin.com/in/jaclynessig/" target="_blank" rel="noopener noreferrer">
+            Connect on LinkedIn
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <!-- Replace this URL if your Curio Pieces homepage changes. -->
+          <a class="button secondary" href="https://curiopieces.com" target="_blank" rel="noopener noreferrer">
+            Explore Curio Pieces
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section yoga-section" id="outside">
+      <div class="container yoga-grid">
+        <div class="photo-frame reveal">
+          <!-- Add your yoga photo at assets/yoga.jpg, or change the src below. -->
+          <img src="assets/yoga.jpg" alt="Jacki in an exquisite cow pose." loading="lazy" onerror="this.closest('.photo-frame').classList.add('missing-image'); this.remove();" />
+        </div>
+
+        <div class="side-copy reveal">
+          <div class="eyebrow">Practice, not perfection</div>
+          <h2>Balance is key.</h2>
+          <p>
+            I've been practicing vinyasa yoga for nearly 2 years. It's necessary to take me out of my mind and grounded in my body.  
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-section" id="move">
+      <div class="container video-layout">
+        <div class="video-copy reveal">
+          <div class="eyebrow">A different kind of experiment</div>
+          <h2>Another mode of mind/body connection.</h2>
+          <p>
+            I started dancing 3 years ago, I only wish I had started sooner. Here is a video of my second (ever!) public performance at the Solano Stroll.  Learning new choreography every few months keeps me in a growth mindset and the high of finally nailing the routine keeps me coming back.   
+          </p>
+        </div>
+
+<div class="video-shell reveal" data-video-shell>
+  <iframe
+    src="https://www.youtube.com/embed/iXCAQHSsYlQ"
+    title="Jacki dancing hip hop"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+              <span>Your hip hop video will live here.</span>
+              <small>Replace the iframe’s data-youtube-embed value with your YouTube embed URL.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section curio-section" id="curio">
+      <div class="container">
+        <div class="curio-card reveal">
+          <div>
+            <div class="eyebrow">Arts and crafts with laser beams</div>
+            <h2>Curio Pieces</h2>
+            <p>
+              Curio Pieces is a project I started to explore how technology can be used to get people curious about nature. I also love tinkering with the laser engraver and surprising my family and friends with personalized art. Pictured is a piece I made featuring my friend's (and my favorite) dog, Buster Brown, for his birthday.  
+            </p>
+
+            <div class="button-row">
+              <!-- Replace this URL if your Curio Pieces homepage changes. -->
+              <a class="button" href="https://curiopieces.com" target="_blank" rel="noopener noreferrer">
+                Visit Curio Pieces
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+<div class="curio-art curio-image-frame">
+  <img 
+    src="assets/buster-card.jpg" 
+    alt="Curio Pieces laser-engraved Buster card." 
+    loading="lazy"
+  />
+</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p>Built by Jacki Essig. More coming soon.</p>
+        <p>© <span id="current-year"></span> Jacki Essig</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

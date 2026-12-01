@@ -582,9 +582,8 @@ a:focus-visible { outline: 3px solid var(--deep-sage); outline-offset: 5px; }
 .professional-intro h1 { font-size: clamp(3rem, 5vw, 5rem); }
 .professional-intro > p { max-width: 610px; margin-top: 18px; font-size: clamp(1rem, 1.3vw, 1.12rem); }
 .professional-intro .professional-tagline { color: var(--deep-sage); font-size: clamp(.92rem, 1.3vw, 1.08rem); font-weight: 750; letter-spacing: .035em; }
-.hero-clip-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
-.professional-portrait { position: relative; min-width: 0; width: 100%; margin: 0; align-self: center; justify-self: end; height: auto; aspect-ratio: 4 / 5; max-width: min(100%, 440px); clip-path: url(#portrait-wave); background: var(--sage); }
-.professional-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.professional-portrait { position: relative; min-width: 0; width: 100%; margin: 0; align-self: center; justify-self: center; height: auto; aspect-ratio: 4 / 5; max-width: min(100%, 440px); overflow: hidden; border-radius: 32px; background: var(--sage); }
+.professional-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: inherit; }
 .professional-overview { background: var(--paper); padding: clamp(56px, 7vw, 96px) 0; }
 .professional-overview h2 { font-size: clamp(2.5rem, 4.8vw, 4.2rem); margin-bottom: 32px; }
 .professional-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
@@ -601,7 +600,7 @@ a:focus-visible { outline: 3px solid var(--deep-sage); outline-offset: 5px; }
 @media (max-width: 800px) {
   .professional-grid { grid-template-columns: minmax(0, 1fr); }
   .professional-intro { padding: 28px 24px 22px; }
-  .professional-portrait { width: min(88%, 340px); height: auto; aspect-ratio: 4 / 5; margin: 0 auto 36px; justify-self: center; clip-path: none; overflow: hidden; border-radius: 28% 18% 23% 18% / 18% 22% 14% 24%; }
+  .professional-portrait { width: min(88%, 340px); height: auto; aspect-ratio: 4 / 5; margin: 0 auto 36px; justify-self: center; border-radius: 32px; }
   .professional-portrait img { object-fit: cover; border-radius: inherit; }
   .professional-hero { padding: 0; }
   .professional-cards { grid-template-columns: minmax(0, 1fr); }

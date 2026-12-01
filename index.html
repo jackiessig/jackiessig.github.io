@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="The personal homepage of Jacki Essig, PhD: neuroscientist, biotech builder, and curious artist." />
+  <meta name="description" content="The personal homepage of Jacki Essig, PhD: neuroscientist, entrepreneur, optimist, and co-founder of BioCompute." />
   <title>Jacki Essig, PhD | Leading with curiosity</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -18,6 +18,8 @@
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work">Current work</a>
+        <a href="#journey">Professional journey</a>
         <a href="#outside">Outside the lab</a>
         <a href="#move">Move</a>
         <a href="#curio">Curio Pieces</a>
@@ -26,32 +28,47 @@
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container hero-content reveal">
-        <div class="eyebrow">Life is an experiment</div>
-        <h1>Hello world, I’m Jacki.</h1>
-        <p class="hero-subtitle">
-          I'm genuinely curious about the people and flavors of the world.  I love ideas that explore the relationship between the self, others, and the fabric of reality. I thrive on the exponential slope of the S-shaped learning curve, and I'm currently motivated to expand my knowledge in new scientific domains, business ownership, and the art of stillness. 
-        </p>
-        <p class="hero-note">
-          *Like myself, this site is a work in progress*.
-        </p>
-        <p class="construction-note">
-          Professional site coming soon.
-        </p>
+    <section class="hero professional-hero">
+      <div class="container professional-grid">
+        <div class="professional-intro">
+          <div class="eyebrow">Life is an experiment</div>
+          <h1>Hello world, I’m Jacki.</h1>
+          <p class="professional-tagline">Neuroscientist · Entrepreneur · Optimist</p>
+          <p>I'm enamored by the complexity of life and have built a career developing tools to interrogate biological systems, from genes to neural circuits. I'm chasing answers as much as I'm chasing progress, deliberately choosing high-risk, high-reward projects with the potential to change life as we know it.</p>
+          <p>I'm currently the co-founder and CTO of BioCompute, where we're developing technologies at the intersection of biology and automation to usher in the next era of computing, powered by molecules.</p>
+          <div class="button-row">
+            <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="https://www.linkedin.com/in/jaclynessig/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="professional-portrait">
+          <img src="assets/jacki-snail-portrait.jpg" alt="Jacki smiling while holding a green leaf with a snail." width="960" height="1200" fetchpriority="high" />
+        </figure>
+      </div>
+    </section>
 
-        <div class="button-row">
-          <!-- Replace # with your LinkedIn URL, for example: https://www.linkedin.com/in/your-profile/ -->
-          <a class="button" href="https://www.linkedin.com/in/jaclynessig/" target="_blank" rel="noopener noreferrer">
-            Connect on LinkedIn
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <!-- Replace this URL if your Curio Pieces homepage changes. -->
-          <a class="button secondary" href="https://curiopieces.com" target="_blank" rel="noopener noreferrer">
-            Explore Curio Pieces
-            <span aria-hidden="true">↗</span>
-          </a>
+    <section class="section professional-overview" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="eyebrow">A little about me</div>
+        <h2 id="overview-heading">What I do and what I love.</h2>
+        <div class="professional-cards">
+          <article class="professional-card work-card" id="work">
+            <div class="eyebrow">Current work</div>
+            <h3>BioCompute</h3>
+            <p class="card-role">Co-founder &amp; CTO</p>
+            <p>Developing technologies for biological experimentation, automation and molecular computing.</p>
+          </article>
+          <article class="professional-card journey-card" id="journey">
+            <div class="eyebrow">Professional journey</div>
+            <h3>From circuits to cells</h3>
+            <p>My background spans systems neuroscience, computational analysis, gene regulation, biotechnology and entrepreneurship.</p>
+          </article>
+          <article class="professional-card personal-card">
+            <div class="eyebrow">Outside the lab</div>
+            <h3>Always curious</h3>
+            <p>Movement, nature and making things. A few of the ways I explore the world beyond my work.</p>
+            <a class="card-link" href="#outside">Explore more <span aria-hidden="true">↓</span></a>
+          </article>
         </div>
       </div>
     </section>

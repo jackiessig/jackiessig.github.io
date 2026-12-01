@@ -604,3 +604,8 @@ a:focus-visible { outline: 3px solid var(--deep-sage); outline-offset: 5px; }
   .professional-hero { padding: 35px 0 50px; }
   .nav-links { gap: 8px 16px; }
 }
+
+/* Direct video link for browsers that block embedded playback. */
+.video-media { min-width: 0; }
+.video-fallback { display: inline-block; margin-top: 14px; color: white; font-size: .9rem; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
+.video-fallback:hover { color: var(--yellow); }

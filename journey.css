@@ -38,3 +38,7 @@
 /* Photographic chapters */
 .journey-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;align-items:start;margin:28px 0 4px}
 .journey-photo{min-width:0;margin:0}.journey-photo a{display:block;border-radius:18px;overflow:hidden;background:var(--paper)}.journey-photo img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain}.journey-photo figcaption{font-size:.85rem;line-height:1.5;color:var(--deep-sage);margin-top:9px}.journey-photo.photo-wide{grid-column:1/-1}.journey-photo.photo-wide img{max-height:440px}.journey-award{margin-top:26px;background:var(--lavender);border-radius:20px;padding:24px 28px}.journey-award .eyebrow{margin-bottom:10px}.journey-award h3{font-size:1.7rem;line-height:1.15}@media(max-width:480px){.journey-gallery{grid-template-columns:1fr;gap:22px}.journey-photo img,.journey-photo.photo-wide img{max-height:420px}.journey-award{padding:22px}}
+
+/* Keep the lower-resolution JPM photograph at a modest display size. */
+.journey-photo.photo-compact { width: 100%; max-width: 340px; justify-self: center; }
+.journey-photo.photo-compact img { max-height: none; }

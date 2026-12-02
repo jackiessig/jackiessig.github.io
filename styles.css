@@ -636,3 +636,7 @@ a:focus-visible { outline: 3px solid var(--deep-sage); outline-offset: 5px; }
   .hero-plant { width: 88px; left: 3px; }
   .hero-neuron { width: 120px; right: 3px; }
 }
+
+/* Allow the expanded site navigation to wrap before it crowds the brand. */
+.nav{gap:18px}.nav-links{flex-wrap:wrap;justify-content:flex-end;gap:12px 20px}
+@media(max-width:800px){.nav-links{justify-content:flex-start;gap:8px 15px}}
